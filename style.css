@@ -1,0 +1,49 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #020205;
+}
+
+#sky {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+#again {
+  position: fixed;
+  z-index: 2;
+  bottom: 16px;
+  top: auto;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 9px 18px;
+  border: 1px solid #a8b9ed;
+  border-radius: 22px;
+  background: #100d18dd;
+  color: #fff;
+  font: 14px Georgia, serif;
+  cursor: pointer;
+}
+
+#again:hover {
+  background: #292036;
+}
+
+#message {
+  position: fixed;
+  z-index: 2;
+  top: 48px;
+  width: 100%;
+  text-align: center;
+  color: #ffdce3;
+  font: 13px Georgia, serif;
+}
